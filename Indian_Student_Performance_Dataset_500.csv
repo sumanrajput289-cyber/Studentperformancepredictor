@@ -1,0 +1,501 @@
+Student_ID,Gender,Age,City,State,Attendance_Percentage,Study_Hours_Per_Day,Previous_Semester_GPA,Assignment_Score,Internal_Marks,Family_Income,Internet_Access,Extracurricular_Participation,Final_Performance
+STU001,Male,18,Guwahati,Assam,51,6.2,5.85,48,48,1243716,Yes,No,Excellent
+STU002,Female,22,Guwahati,Assam,63,2.6,7.81,75,60,1462906,No,Yes,Excellent
+STU003,Male,19,Patna,Bihar,98,6.6,8.34,61,70,426064,Yes,No,Excellent
+STU004,Male,22,Bengaluru,Karnataka,56,3.5,6.39,56,40,1063483,Yes,No,Average
+STU005,Male,24,Jaipur,Rajasthan,73,5.0,8.38,42,64,706890,Yes,Yes,Excellent
+STU006,Male,21,Mumbai,Maharashtra,79,5.4,6.51,63,80,539368,No,Yes,Excellent
+STU007,Male,23,Jorhat,Assam,79,3.7,9.94,80,63,780070,Yes,Yes,Excellent
+STU008,Female,20,Bengaluru,Karnataka,67,1.5,9.52,76,75,545910,No,No,Excellent
+STU009,Male,20,Mumbai,Maharashtra,58,2.7,7.59,56,89,1323757,No,No,Excellent
+STU010,Male,24,Lucknow,Uttar Pradesh,81,1.6,4.76,47,54,1415849,Yes,No,Average
+STU011,Male,22,Bengaluru,Karnataka,88,8.0,7.41,75,36,340232,No,No,Excellent
+STU012,Female,21,Bengaluru,Karnataka,60,4.2,9.75,96,68,1149805,Yes,Yes,Excellent
+STU013,Male,19,Jorhat,Assam,73,6.3,7.47,89,35,1356077,No,No,Excellent
+STU014,Male,20,Pune,Maharashtra,69,2.7,5.82,76,45,279628,No,Yes,Excellent
+STU015,Female,23,Kolkata,West Bengal,85,2.2,7.4,78,89,544173,Yes,No,Excellent
+STU016,Male,19,Kolkata,West Bengal,83,4.2,5.86,44,78,144112,Yes,Yes,Excellent
+STU017,Female,21,Patna,Bihar,64,1.5,4.67,61,44,1178263,Yes,No,Average
+STU018,Male,19,Lucknow,Uttar Pradesh,58,6.1,9.35,76,95,609602,No,No,Excellent
+STU019,Female,23,Guwahati,Assam,92,4.0,6.83,69,41,1470395,Yes,Yes,Excellent
+STU020,Male,19,Guwahati,Assam,65,2.3,7.45,48,89,484802,No,No,Excellent
+STU021,Female,25,Kolkata,West Bengal,85,1.7,8.09,74,36,295586,Yes,Yes,Excellent
+STU022,Female,22,Kolkata,West Bengal,63,7.1,9.46,50,83,104520,No,No,Excellent
+STU023,Male,18,Bengaluru,Karnataka,94,7.7,9.97,75,97,424632,Yes,No,Excellent
+STU024,Male,19,Jaipur,Rajasthan,97,4.8,8.61,43,41,1325109,No,Yes,Excellent
+STU025,Male,24,Jorhat,Assam,54,5.2,8.21,55,86,351420,Yes,Yes,Excellent
+STU026,Male,22,Jaipur,Rajasthan,86,4.7,9.64,53,75,600560,No,No,Excellent
+STU027,Male,22,Kolkata,West Bengal,70,7.5,9.65,40,93,1402665,Yes,Yes,Excellent
+STU028,Male,22,Jorhat,Assam,72,7.2,9.34,63,71,430819,No,No,Excellent
+STU029,Female,21,Guwahati,Assam,58,2.9,9.39,87,54,671155,No,Yes,Excellent
+STU030,Male,18,Mumbai,Maharashtra,82,4.4,9.48,94,41,293563,No,No,Excellent
+STU031,Male,19,Pune,Maharashtra,99,1.9,9.89,50,91,1256957,No,Yes,Excellent
+STU032,Female,23,Jorhat,Assam,84,1.3,6.53,75,53,1001328,Yes,Yes,Excellent
+STU033,Male,20,Patna,Bihar,72,2.5,5.87,46,80,1274160,No,Yes,Excellent
+STU034,Male,24,Jorhat,Assam,76,1.2,8.55,61,87,620444,No,Yes,Excellent
+STU035,Male,21,Patna,Bihar,80,2.6,8.99,69,79,740031,Yes,Yes,Excellent
+STU036,Male,19,Bengaluru,Karnataka,71,3.0,4.88,89,70,836406,No,No,Excellent
+STU037,Female,24,Mumbai,Maharashtra,61,5.1,9.91,42,48,1351100,No,No,Excellent
+STU038,Male,23,Jaipur,Rajasthan,82,1.8,9.45,52,67,193085,No,Yes,Excellent
+STU039,Female,24,Bengaluru,Karnataka,54,7.6,9.56,79,75,1491224,Yes,No,Excellent
+STU040,Female,24,Pune,Maharashtra,75,5.9,7.55,52,88,1494458,No,Yes,Excellent
+STU041,Male,25,Lucknow,Uttar Pradesh,50,3.1,5.66,90,76,1075150,No,No,Excellent
+STU042,Male,21,Jorhat,Assam,92,1.6,7.33,80,77,295847,Yes,No,Excellent
+STU043,Female,25,Jorhat,Assam,51,1.3,9.91,79,44,1055076,No,Yes,Excellent
+STU044,Female,18,Bengaluru,Karnataka,65,2.0,8.28,97,48,991596,Yes,Yes,Excellent
+STU045,Female,25,Lucknow,Uttar Pradesh,65,7.4,5.17,48,94,1213864,No,No,Excellent
+STU046,Male,22,Jorhat,Assam,97,7.0,6.98,88,66,1437272,No,No,Excellent
+STU047,Male,21,Kolkata,West Bengal,54,6.0,5.79,61,75,1232781,Yes,Yes,Excellent
+STU048,Male,21,Bengaluru,Karnataka,94,2.1,5.68,66,87,793908,No,No,Excellent
+STU049,Male,23,Bengaluru,Karnataka,74,7.3,7.71,84,37,1307310,No,No,Excellent
+STU050,Male,22,Mumbai,Maharashtra,98,3.7,9.4,93,88,1228730,Yes,No,Excellent
+STU051,Male,24,Bengaluru,Karnataka,81,1.2,6.35,83,86,446123,No,Yes,Excellent
+STU052,Female,24,Jaipur,Rajasthan,86,5.6,4.96,67,52,1068251,Yes,Yes,Excellent
+STU053,Male,25,Pune,Maharashtra,63,4.2,6.36,96,83,683546,No,No,Excellent
+STU054,Male,21,Patna,Bihar,97,4.8,10.0,62,63,1463450,Yes,Yes,Excellent
+STU055,Female,23,Delhi,Delhi,51,5.3,5.81,70,49,1282729,Yes,No,Excellent
+STU056,Female,24,Jorhat,Assam,88,5.3,8.61,47,55,752295,Yes,Yes,Excellent
+STU057,Male,23,Bengaluru,Karnataka,95,2.4,7.76,93,66,313702,No,Yes,Excellent
+STU058,Male,24,Lucknow,Uttar Pradesh,77,5.6,4.88,81,78,126533,No,No,Excellent
+STU059,Female,24,Pune,Maharashtra,90,7.2,7.03,49,90,469385,No,No,Excellent
+STU060,Female,24,Jaipur,Rajasthan,67,3.3,5.85,99,46,684954,No,Yes,Excellent
+STU061,Female,22,Pune,Maharashtra,51,4.5,6.29,71,62,844121,No,No,Excellent
+STU062,Female,25,Lucknow,Uttar Pradesh,50,4.6,5.55,55,87,1124622,Yes,No,Excellent
+STU063,Female,24,Patna,Bihar,55,3.1,6.72,55,74,1492425,No,No,Excellent
+STU064,Female,19,Lucknow,Uttar Pradesh,71,3.5,7.0,59,67,583473,Yes,Yes,Excellent
+STU065,Male,22,Lucknow,Uttar Pradesh,98,5.8,5.55,87,96,679861,No,Yes,Excellent
+STU066,Female,20,Delhi,Delhi,73,2.3,4.58,74,51,675272,Yes,Yes,Average
+STU067,Male,22,Kolkata,West Bengal,56,7.1,7.66,70,96,1023730,No,Yes,Excellent
+STU068,Male,21,Kolkata,West Bengal,57,6.8,6.7,44,41,418194,Yes,No,Excellent
+STU069,Female,22,Guwahati,Assam,85,6.4,7.83,90,63,1195914,No,No,Excellent
+STU070,Male,20,Jaipur,Rajasthan,77,3.1,7.92,79,47,535762,Yes,No,Excellent
+STU071,Male,21,Delhi,Delhi,61,4.9,5.36,66,92,1345312,No,No,Excellent
+STU072,Male,21,Mumbai,Maharashtra,95,3.0,9.23,44,64,654811,Yes,No,Excellent
+STU073,Male,25,Jorhat,Assam,67,6.8,4.89,50,74,1347897,No,No,Excellent
+STU074,Female,23,Mumbai,Maharashtra,94,3.8,6.0,74,98,1018046,Yes,Yes,Excellent
+STU075,Female,25,Jaipur,Rajasthan,66,1.2,5.76,83,37,665205,Yes,Yes,Average
+STU076,Female,23,Mumbai,Maharashtra,61,8.0,6.9,92,97,291349,No,No,Excellent
+STU077,Female,19,Pune,Maharashtra,92,1.7,5.38,66,98,704436,No,Yes,Excellent
+STU078,Male,21,Pune,Maharashtra,66,3.3,9.84,65,100,102413,No,No,Excellent
+STU079,Female,25,Lucknow,Uttar Pradesh,73,5.4,7.24,68,41,526892,No,Yes,Excellent
+STU080,Female,19,Kolkata,West Bengal,57,1.2,7.97,91,65,432143,No,Yes,Excellent
+STU081,Female,25,Delhi,Delhi,57,4.2,5.15,93,54,1145169,No,No,Excellent
+STU082,Female,23,Kolkata,West Bengal,65,4.2,5.3,52,100,386278,Yes,No,Excellent
+STU083,Female,23,Lucknow,Uttar Pradesh,67,6.7,6.06,59,97,411627,No,No,Excellent
+STU084,Female,18,Lucknow,Uttar Pradesh,98,4.8,7.0,60,59,600811,No,Yes,Excellent
+STU085,Male,20,Pune,Maharashtra,97,4.3,9.52,64,84,1491856,Yes,No,Excellent
+STU086,Male,24,Lucknow,Uttar Pradesh,87,3.3,5.05,94,91,309110,No,Yes,Excellent
+STU087,Female,23,Jorhat,Assam,54,4.3,9.83,61,85,1462806,Yes,No,Excellent
+STU088,Male,19,Kolkata,West Bengal,84,1.3,4.88,80,71,577073,Yes,No,Excellent
+STU089,Female,24,Kolkata,West Bengal,60,5.9,9.47,42,76,217690,No,No,Excellent
+STU090,Female,21,Jorhat,Assam,65,4.7,7.61,90,58,456481,Yes,Yes,Excellent
+STU091,Female,20,Kolkata,West Bengal,87,2.0,7.04,56,93,635458,Yes,No,Excellent
+STU092,Male,24,Guwahati,Assam,78,7.6,9.93,59,89,624493,No,No,Excellent
+STU093,Female,18,Kolkata,West Bengal,56,2.7,7.65,76,72,719143,Yes,No,Excellent
+STU094,Male,21,Jaipur,Rajasthan,93,6.4,9.85,98,98,700192,Yes,No,Excellent
+STU095,Female,25,Jaipur,Rajasthan,66,5.7,8.47,82,52,1417531,Yes,Yes,Excellent
+STU096,Male,20,Patna,Bihar,87,3.6,5.22,98,72,785179,No,Yes,Excellent
+STU097,Female,19,Lucknow,Uttar Pradesh,73,4.7,9.52,93,56,638905,No,No,Excellent
+STU098,Female,18,Kolkata,West Bengal,54,2.0,9.82,95,85,1268769,No,Yes,Excellent
+STU099,Male,21,Mumbai,Maharashtra,84,1.9,6.53,87,68,1325911,No,No,Excellent
+STU100,Female,24,Kolkata,West Bengal,51,5.3,9.69,60,63,1458225,Yes,No,Excellent
+STU101,Female,25,Guwahati,Assam,58,1.3,4.7,71,49,303826,Yes,Yes,Average
+STU102,Male,25,Pune,Maharashtra,92,7.6,8.33,74,88,1331741,Yes,No,Excellent
+STU103,Male,23,Jaipur,Rajasthan,76,7.6,6.04,84,82,555647,No,No,Excellent
+STU104,Male,19,Guwahati,Assam,93,3.6,9.46,81,80,226982,No,No,Excellent
+STU105,Male,21,Kolkata,West Bengal,55,5.6,8.03,78,37,206070,No,Yes,Excellent
+STU106,Female,20,Guwahati,Assam,98,4.9,7.73,92,64,789039,Yes,Yes,Excellent
+STU107,Male,23,Jorhat,Assam,84,2.8,5.46,82,38,376411,Yes,No,Excellent
+STU108,Female,19,Patna,Bihar,61,2.9,5.2,66,49,233290,No,No,Average
+STU109,Female,24,Kolkata,West Bengal,82,2.6,7.88,86,73,1060584,Yes,Yes,Excellent
+STU110,Male,20,Bengaluru,Karnataka,93,1.8,8.42,68,44,269429,No,Yes,Excellent
+STU111,Female,19,Mumbai,Maharashtra,89,5.4,7.52,60,83,1352821,No,No,Excellent
+STU112,Female,23,Guwahati,Assam,91,5.6,8.73,86,62,1001922,No,Yes,Excellent
+STU113,Male,25,Kolkata,West Bengal,75,3.9,5.02,67,75,1494832,No,No,Excellent
+STU114,Male,24,Guwahati,Assam,55,6.8,5.01,46,82,372871,Yes,No,Excellent
+STU115,Male,21,Pune,Maharashtra,92,7.6,6.83,98,41,703202,No,No,Excellent
+STU116,Female,18,Jorhat,Assam,92,4.4,9.16,62,82,340931,No,Yes,Excellent
+STU117,Male,20,Jaipur,Rajasthan,92,6.8,5.97,51,69,747987,No,No,Excellent
+STU118,Female,25,Jorhat,Assam,86,5.6,4.88,87,38,292429,Yes,No,Excellent
+STU119,Male,19,Pune,Maharashtra,60,3.6,8.47,89,45,210328,Yes,Yes,Excellent
+STU120,Female,24,Mumbai,Maharashtra,78,5.6,7.17,68,88,672872,Yes,Yes,Excellent
+STU121,Male,18,Guwahati,Assam,68,5.7,7.76,73,74,195247,Yes,No,Excellent
+STU122,Male,25,Delhi,Delhi,69,7.6,8.72,88,67,707014,No,Yes,Excellent
+STU123,Female,18,Bengaluru,Karnataka,61,1.9,7.43,54,99,1271728,No,Yes,Excellent
+STU124,Female,19,Bengaluru,Karnataka,51,4.2,4.93,60,89,1302506,No,No,Excellent
+STU125,Male,21,Bengaluru,Karnataka,51,7.8,5.45,100,93,858860,Yes,No,Excellent
+STU126,Male,19,Bengaluru,Karnataka,87,3.8,4.93,95,74,812010,Yes,No,Excellent
+STU127,Male,20,Lucknow,Uttar Pradesh,90,1.8,7.3,97,79,836309,Yes,Yes,Excellent
+STU128,Female,23,Mumbai,Maharashtra,62,2.2,5.34,88,44,471502,No,No,Average
+STU129,Male,22,Pune,Maharashtra,59,4.1,7.08,80,73,676032,Yes,No,Excellent
+STU130,Female,18,Kolkata,West Bengal,78,1.3,6.53,58,44,1451963,Yes,No,Average
+STU131,Male,23,Kolkata,West Bengal,86,5.6,6.27,70,99,416378,Yes,No,Excellent
+STU132,Female,22,Guwahati,Assam,82,5.5,4.72,85,91,1021534,Yes,No,Excellent
+STU133,Female,22,Bengaluru,Karnataka,76,6.4,8.23,43,77,238227,No,Yes,Excellent
+STU134,Female,22,Mumbai,Maharashtra,96,7.0,9.8,78,54,799110,Yes,Yes,Excellent
+STU135,Male,24,Bengaluru,Karnataka,58,5.2,9.66,59,83,1449503,No,Yes,Excellent
+STU136,Male,20,Lucknow,Uttar Pradesh,73,1.1,6.2,100,62,816664,No,Yes,Excellent
+STU137,Female,20,Jorhat,Assam,54,3.1,8.83,72,39,1488166,No,Yes,Excellent
+STU138,Female,21,Jorhat,Assam,61,6.8,8.74,91,56,1017867,Yes,No,Excellent
+STU139,Female,21,Kolkata,West Bengal,89,3.0,8.62,68,64,1219902,Yes,No,Excellent
+STU140,Male,20,Pune,Maharashtra,93,7.6,9.91,69,71,900844,No,Yes,Excellent
+STU141,Male,20,Mumbai,Maharashtra,53,5.5,9.31,75,48,1181940,Yes,No,Excellent
+STU142,Male,24,Mumbai,Maharashtra,78,7.3,5.31,67,46,565647,No,No,Excellent
+STU143,Male,23,Patna,Bihar,75,4.5,5.8,45,82,570891,Yes,No,Excellent
+STU144,Male,18,Jorhat,Assam,58,1.3,9.55,70,52,1083795,No,Yes,Excellent
+STU145,Female,19,Mumbai,Maharashtra,63,6.8,7.52,86,89,333175,No,Yes,Excellent
+STU146,Male,20,Patna,Bihar,65,3.9,8.87,69,43,332485,No,Yes,Excellent
+STU147,Male,18,Mumbai,Maharashtra,77,1.0,6.44,76,88,492825,Yes,No,Excellent
+STU148,Female,21,Bengaluru,Karnataka,80,1.3,6.63,63,67,134062,No,Yes,Excellent
+STU149,Female,25,Guwahati,Assam,99,5.1,8.66,48,40,838824,No,Yes,Excellent
+STU150,Male,18,Jorhat,Assam,58,1.4,8.77,69,39,715393,Yes,Yes,Excellent
+STU151,Female,23,Pune,Maharashtra,69,4.6,9.94,74,95,631237,Yes,Yes,Excellent
+STU152,Female,20,Patna,Bihar,91,3.3,5.18,63,90,938906,No,No,Excellent
+STU153,Female,20,Kolkata,West Bengal,94,4.5,9.58,73,69,273248,No,Yes,Excellent
+STU154,Male,25,Lucknow,Uttar Pradesh,68,3.2,4.94,82,72,742768,No,No,Excellent
+STU155,Female,23,Pune,Maharashtra,78,1.3,9.29,62,90,675784,Yes,Yes,Excellent
+STU156,Male,23,Lucknow,Uttar Pradesh,97,5.8,9.74,49,91,172978,Yes,Yes,Excellent
+STU157,Male,20,Pune,Maharashtra,74,7.6,4.68,49,92,877968,No,No,Excellent
+STU158,Female,19,Lucknow,Uttar Pradesh,73,3.8,8.07,55,49,154344,Yes,No,Excellent
+STU159,Male,19,Mumbai,Maharashtra,99,2.8,6.95,79,71,1130121,Yes,Yes,Excellent
+STU160,Female,20,Kolkata,West Bengal,61,7.3,6.95,45,75,828603,Yes,No,Excellent
+STU161,Female,23,Jorhat,Assam,100,3.5,5.73,52,52,596471,No,Yes,Excellent
+STU162,Female,19,Kolkata,West Bengal,85,1.9,9.36,44,74,935001,No,No,Excellent
+STU163,Female,18,Jorhat,Assam,70,5.5,6.97,83,79,369137,Yes,Yes,Excellent
+STU164,Female,21,Guwahati,Assam,83,2.1,5.41,60,63,825662,No,Yes,Excellent
+STU165,Male,23,Lucknow,Uttar Pradesh,67,1.9,6.17,74,46,1153972,Yes,Yes,Average
+STU166,Male,25,Jaipur,Rajasthan,52,6.8,4.66,42,68,1465518,Yes,No,Excellent
+STU167,Male,20,Lucknow,Uttar Pradesh,68,5.5,6.16,55,86,723764,No,Yes,Excellent
+STU168,Female,20,Kolkata,West Bengal,76,4.4,5.62,78,53,755533,No,No,Excellent
+STU169,Male,19,Pune,Maharashtra,82,4.9,6.26,69,50,660928,No,Yes,Excellent
+STU170,Male,20,Patna,Bihar,68,7.6,9.25,66,66,434914,No,No,Excellent
+STU171,Male,21,Kolkata,West Bengal,82,4.3,9.33,71,37,288846,No,No,Excellent
+STU172,Female,20,Jaipur,Rajasthan,72,1.3,6.05,78,95,699257,Yes,Yes,Excellent
+STU173,Female,19,Mumbai,Maharashtra,96,3.6,6.72,42,86,207285,Yes,No,Excellent
+STU174,Female,23,Bengaluru,Karnataka,82,4.2,7.52,92,50,369826,Yes,No,Excellent
+STU175,Male,20,Lucknow,Uttar Pradesh,73,6.3,5.59,72,86,1148739,Yes,Yes,Excellent
+STU176,Male,24,Pune,Maharashtra,80,4.6,5.32,97,100,393141,No,No,Excellent
+STU177,Female,18,Jaipur,Rajasthan,97,6.9,7.77,72,100,1216397,No,No,Excellent
+STU178,Female,21,Pune,Maharashtra,71,5.7,9.89,77,74,1419654,Yes,No,Excellent
+STU179,Male,21,Patna,Bihar,87,4.4,7.38,86,83,409908,Yes,Yes,Excellent
+STU180,Male,21,Patna,Bihar,78,3.2,5.33,84,61,960623,No,Yes,Excellent
+STU181,Female,22,Lucknow,Uttar Pradesh,70,8.0,7.13,64,75,463189,No,No,Excellent
+STU182,Male,25,Jaipur,Rajasthan,80,2.3,5.86,75,73,571580,No,No,Excellent
+STU183,Female,23,Pune,Maharashtra,80,3.4,9.64,90,70,703538,Yes,No,Excellent
+STU184,Male,21,Jorhat,Assam,68,1.3,9.75,45,79,1027729,No,No,Excellent
+STU185,Male,21,Lucknow,Uttar Pradesh,67,7.5,8.33,48,48,1391168,Yes,Yes,Excellent
+STU186,Female,25,Delhi,Delhi,53,1.7,6.32,70,47,388289,Yes,Yes,Average
+STU187,Male,18,Kolkata,West Bengal,91,2.4,9.8,60,71,1454546,Yes,Yes,Excellent
+STU188,Female,18,Jorhat,Assam,76,7.2,5.47,98,39,932557,No,Yes,Excellent
+STU189,Female,22,Patna,Bihar,69,5.0,5.09,61,71,1052839,No,Yes,Excellent
+STU190,Female,21,Delhi,Delhi,57,3.3,8.52,81,67,490487,Yes,No,Excellent
+STU191,Female,19,Jorhat,Assam,89,7.0,9.43,92,89,1180621,No,Yes,Excellent
+STU192,Female,23,Jorhat,Assam,58,4.3,9.65,40,68,904413,Yes,No,Excellent
+STU193,Female,22,Mumbai,Maharashtra,87,6.1,4.56,81,81,595562,Yes,Yes,Excellent
+STU194,Male,21,Jorhat,Assam,75,5.8,9.58,96,74,346238,No,No,Excellent
+STU195,Male,19,Jorhat,Assam,80,2.1,8.61,78,82,972091,No,Yes,Excellent
+STU196,Male,23,Lucknow,Uttar Pradesh,78,4.7,6.49,98,49,229516,Yes,Yes,Excellent
+STU197,Female,20,Lucknow,Uttar Pradesh,78,1.8,5.63,77,97,290718,No,Yes,Excellent
+STU198,Male,21,Lucknow,Uttar Pradesh,76,4.2,4.82,69,74,145655,No,No,Excellent
+STU199,Female,24,Jaipur,Rajasthan,54,1.3,6.39,44,42,244743,No,Yes,Average
+STU200,Female,24,Jorhat,Assam,99,1.9,8.03,86,88,885301,No,No,Excellent
+STU201,Male,21,Guwahati,Assam,93,7.7,9.31,48,79,348791,Yes,No,Excellent
+STU202,Male,25,Patna,Bihar,98,1.2,6.14,83,89,1215545,No,Yes,Excellent
+STU203,Male,21,Pune,Maharashtra,59,2.9,9.66,86,49,167564,No,Yes,Excellent
+STU204,Female,21,Guwahati,Assam,56,5.2,6.96,83,41,613244,Yes,No,Excellent
+STU205,Female,21,Lucknow,Uttar Pradesh,63,6.3,8.77,48,99,706629,Yes,No,Excellent
+STU206,Female,25,Mumbai,Maharashtra,59,7.9,7.37,66,73,677039,Yes,Yes,Excellent
+STU207,Female,24,Patna,Bihar,72,7.6,8.19,90,75,973096,No,Yes,Excellent
+STU208,Female,24,Jorhat,Assam,98,4.8,5.83,54,73,402727,No,Yes,Excellent
+STU209,Female,19,Lucknow,Uttar Pradesh,83,1.9,5.84,53,77,1456240,Yes,No,Excellent
+STU210,Female,21,Lucknow,Uttar Pradesh,96,6.8,4.78,64,40,252639,Yes,Yes,Excellent
+STU211,Male,24,Pune,Maharashtra,69,7.7,4.58,99,59,346029,No,Yes,Excellent
+STU212,Female,25,Delhi,Delhi,85,3.3,6.06,69,80,746808,No,No,Excellent
+STU213,Male,21,Guwahati,Assam,96,4.3,9.12,98,61,877424,No,No,Excellent
+STU214,Female,21,Jorhat,Assam,51,2.8,9.64,77,88,719063,Yes,Yes,Excellent
+STU215,Female,20,Bengaluru,Karnataka,86,6.8,7.25,81,78,639653,No,No,Excellent
+STU216,Male,18,Pune,Maharashtra,60,2.0,7.51,51,42,1198791,Yes,Yes,Average
+STU217,Female,18,Bengaluru,Karnataka,58,6.9,5.77,85,54,119171,Yes,No,Excellent
+STU218,Male,18,Jaipur,Rajasthan,90,5.7,7.89,70,97,132991,Yes,No,Excellent
+STU219,Male,20,Lucknow,Uttar Pradesh,96,2.9,9.88,41,99,1002977,Yes,Yes,Excellent
+STU220,Female,25,Delhi,Delhi,62,5.3,5.89,62,69,932352,Yes,No,Excellent
+STU221,Female,24,Jaipur,Rajasthan,65,7.9,5.74,83,45,1470983,Yes,Yes,Excellent
+STU222,Female,19,Bengaluru,Karnataka,85,4.3,8.0,84,56,273405,No,No,Excellent
+STU223,Female,18,Lucknow,Uttar Pradesh,52,2.6,9.46,84,95,668527,Yes,Yes,Excellent
+STU224,Male,24,Jorhat,Assam,70,1.1,5.64,49,85,261349,No,Yes,Average
+STU225,Male,24,Lucknow,Uttar Pradesh,71,3.7,8.57,90,45,1150238,No,Yes,Excellent
+STU226,Female,25,Delhi,Delhi,54,3.4,8.73,78,85,784461,Yes,No,Excellent
+STU227,Male,19,Delhi,Delhi,72,4.9,6.56,51,83,279713,No,Yes,Excellent
+STU228,Male,18,Mumbai,Maharashtra,59,3.7,8.81,49,84,764122,No,Yes,Excellent
+STU229,Female,19,Mumbai,Maharashtra,78,3.5,5.98,48,46,492989,No,No,Excellent
+STU230,Female,24,Patna,Bihar,55,3.5,5.01,78,76,907902,Yes,No,Excellent
+STU231,Female,22,Guwahati,Assam,96,7.3,9.48,55,56,898452,Yes,Yes,Excellent
+STU232,Female,22,Mumbai,Maharashtra,81,2.0,5.42,57,88,728626,No,Yes,Excellent
+STU233,Male,24,Delhi,Delhi,96,5.4,7.77,52,93,324337,Yes,No,Excellent
+STU234,Female,21,Pune,Maharashtra,89,3.7,9.24,68,77,1003067,Yes,No,Excellent
+STU235,Female,24,Kolkata,West Bengal,70,2.2,6.69,60,72,1427292,No,Yes,Excellent
+STU236,Female,21,Mumbai,Maharashtra,100,3.8,5.13,76,60,1341990,Yes,Yes,Excellent
+STU237,Male,22,Kolkata,West Bengal,68,6.8,4.88,94,87,1147114,Yes,No,Excellent
+STU238,Male,23,Jorhat,Assam,95,4.0,6.57,68,96,1321054,No,No,Excellent
+STU239,Male,24,Lucknow,Uttar Pradesh,88,5.5,4.97,89,66,1479090,No,Yes,Excellent
+STU240,Female,24,Pune,Maharashtra,100,4.0,4.56,56,63,1170965,Yes,No,Excellent
+STU241,Female,24,Kolkata,West Bengal,99,5.8,8.3,49,79,151511,No,Yes,Excellent
+STU242,Female,23,Guwahati,Assam,57,6.8,8.52,62,74,819462,No,Yes,Excellent
+STU243,Male,23,Kolkata,West Bengal,56,4.1,8.33,60,43,729699,Yes,Yes,Excellent
+STU244,Female,24,Guwahati,Assam,93,6.6,9.61,87,66,1182117,Yes,Yes,Excellent
+STU245,Female,24,Kolkata,West Bengal,64,6.6,7.96,51,90,929596,Yes,Yes,Excellent
+STU246,Female,23,Bengaluru,Karnataka,50,5.9,5.63,88,43,1310786,Yes,Yes,Excellent
+STU247,Male,23,Delhi,Delhi,79,1.8,8.19,71,75,1351938,No,No,Excellent
+STU248,Female,19,Pune,Maharashtra,79,5.3,8.98,85,73,1388667,Yes,Yes,Excellent
+STU249,Female,24,Delhi,Delhi,69,1.8,6.55,49,100,914666,No,Yes,Excellent
+STU250,Female,20,Jorhat,Assam,81,5.4,8.31,81,57,1263736,Yes,No,Excellent
+STU251,Male,24,Jorhat,Assam,70,6.9,7.91,95,80,120097,No,Yes,Excellent
+STU252,Male,18,Lucknow,Uttar Pradesh,82,5.6,6.75,71,88,1030824,No,Yes,Excellent
+STU253,Male,22,Delhi,Delhi,68,1.2,5.74,58,56,1059072,No,Yes,Average
+STU254,Male,21,Lucknow,Uttar Pradesh,73,4.8,8.66,88,91,1245785,Yes,No,Excellent
+STU255,Male,23,Mumbai,Maharashtra,52,4.1,6.42,92,46,1020796,Yes,Yes,Excellent
+STU256,Female,20,Jaipur,Rajasthan,90,4.0,7.89,90,61,533990,Yes,No,Excellent
+STU257,Male,22,Pune,Maharashtra,95,3.0,7.65,100,100,299701,Yes,No,Excellent
+STU258,Male,22,Jorhat,Assam,94,7.1,5.87,85,76,619159,No,No,Excellent
+STU259,Female,25,Bengaluru,Karnataka,74,4.2,7.98,96,46,944839,No,No,Excellent
+STU260,Female,21,Pune,Maharashtra,87,1.0,8.76,86,46,1061437,No,Yes,Excellent
+STU261,Female,18,Bengaluru,Karnataka,63,4.5,6.28,58,78,1247793,Yes,No,Excellent
+STU262,Male,24,Patna,Bihar,56,5.4,9.1,41,50,431315,No,No,Excellent
+STU263,Female,19,Delhi,Delhi,94,7.4,9.35,59,55,674660,Yes,No,Excellent
+STU264,Male,18,Pune,Maharashtra,92,7.3,5.41,65,74,591035,No,Yes,Excellent
+STU265,Male,24,Delhi,Delhi,80,1.5,7.77,73,91,119476,Yes,No,Excellent
+STU266,Female,20,Jorhat,Assam,80,1.5,6.61,86,48,316429,No,No,Excellent
+STU267,Female,23,Bengaluru,Karnataka,99,6.7,9.31,81,53,243469,Yes,Yes,Excellent
+STU268,Male,19,Delhi,Delhi,90,6.2,9.56,79,91,555595,Yes,Yes,Excellent
+STU269,Male,22,Jaipur,Rajasthan,96,3.7,9.8,60,52,619645,No,Yes,Excellent
+STU270,Male,21,Patna,Bihar,92,7.1,5.63,78,100,495620,No,No,Excellent
+STU271,Female,20,Kolkata,West Bengal,74,1.8,7.25,78,44,1207897,Yes,No,Excellent
+STU272,Male,22,Bengaluru,Karnataka,86,3.9,7.5,51,95,253074,Yes,Yes,Excellent
+STU273,Female,19,Delhi,Delhi,52,7.5,9.72,65,99,700808,No,No,Excellent
+STU274,Female,24,Lucknow,Uttar Pradesh,84,5.3,6.03,59,45,1172283,Yes,Yes,Excellent
+STU275,Male,21,Jaipur,Rajasthan,90,6.3,8.07,81,43,750472,No,Yes,Excellent
+STU276,Male,20,Guwahati,Assam,77,1.8,7.87,43,74,1496870,Yes,Yes,Excellent
+STU277,Female,19,Patna,Bihar,60,4.5,6.41,73,68,450146,No,Yes,Excellent
+STU278,Female,23,Patna,Bihar,71,6.6,6.0,44,68,1309326,Yes,No,Excellent
+STU279,Male,18,Patna,Bihar,81,7.0,5.42,50,67,315807,Yes,Yes,Excellent
+STU280,Male,23,Patna,Bihar,65,1.3,6.5,98,54,475308,Yes,No,Excellent
+STU281,Male,20,Delhi,Delhi,76,7.4,6.26,92,44,1298597,No,Yes,Excellent
+STU282,Male,25,Delhi,Delhi,83,7.9,9.75,44,94,692040,No,No,Excellent
+STU283,Male,21,Patna,Bihar,73,2.4,7.6,59,66,1072924,No,No,Excellent
+STU284,Male,24,Jorhat,Assam,50,7.5,4.63,74,79,1433666,Yes,No,Excellent
+STU285,Male,18,Mumbai,Maharashtra,56,2.4,9.91,66,97,225609,Yes,No,Excellent
+STU286,Female,19,Delhi,Delhi,83,3.9,9.43,69,45,1317964,Yes,Yes,Excellent
+STU287,Female,23,Jaipur,Rajasthan,86,1.4,8.14,48,65,711688,No,No,Excellent
+STU288,Male,20,Pune,Maharashtra,78,2.9,4.91,52,52,1326221,Yes,Yes,Average
+STU289,Female,19,Kolkata,West Bengal,79,3.2,5.16,62,61,1047738,No,No,Excellent
+STU290,Male,21,Guwahati,Assam,60,6.7,6.17,85,40,550931,No,Yes,Excellent
+STU291,Male,19,Pune,Maharashtra,75,4.6,8.22,56,57,165183,No,No,Excellent
+STU292,Female,23,Kolkata,West Bengal,56,6.6,5.27,40,42,566172,Yes,Yes,Excellent
+STU293,Male,19,Guwahati,Assam,87,5.1,9.55,44,37,235207,Yes,No,Excellent
+STU294,Female,24,Pune,Maharashtra,57,1.3,7.04,50,90,928372,No,Yes,Excellent
+STU295,Female,25,Jorhat,Assam,72,2.5,5.53,57,92,411702,Yes,Yes,Excellent
+STU296,Male,24,Bengaluru,Karnataka,85,4.4,4.98,64,52,979199,Yes,Yes,Excellent
+STU297,Male,18,Pune,Maharashtra,80,4.8,7.17,98,99,774453,No,No,Excellent
+STU298,Male,20,Pune,Maharashtra,88,2.5,9.43,89,70,222874,No,No,Excellent
+STU299,Male,20,Guwahati,Assam,65,5.6,5.97,92,42,560139,No,No,Excellent
+STU300,Female,22,Delhi,Delhi,87,3.2,8.56,62,38,837530,Yes,Yes,Excellent
+STU301,Female,21,Jorhat,Assam,81,1.3,4.81,78,63,141792,No,Yes,Average
+STU302,Male,19,Jorhat,Assam,71,6.0,9.55,94,76,224897,Yes,Yes,Excellent
+STU303,Female,23,Lucknow,Uttar Pradesh,73,7.7,6.55,100,85,1328966,Yes,No,Excellent
+STU304,Female,21,Jorhat,Assam,60,6.1,6.9,80,97,1461429,No,Yes,Excellent
+STU305,Male,20,Jaipur,Rajasthan,61,3.6,8.54,58,51,472681,Yes,No,Excellent
+STU306,Male,21,Jaipur,Rajasthan,70,7.4,9.82,54,48,1140575,Yes,No,Excellent
+STU307,Male,21,Pune,Maharashtra,70,2.2,9.37,45,77,1036650,Yes,No,Excellent
+STU308,Male,24,Guwahati,Assam,72,2.8,5.09,40,41,909368,No,No,Average
+STU309,Female,19,Kolkata,West Bengal,74,3.5,6.56,93,96,1312270,Yes,Yes,Excellent
+STU310,Male,19,Patna,Bihar,68,1.1,5.94,46,44,816823,Yes,No,Average
+STU311,Female,20,Lucknow,Uttar Pradesh,55,3.4,9.92,97,96,164997,No,Yes,Excellent
+STU312,Male,19,Patna,Bihar,56,3.3,9.86,66,68,1485374,No,No,Excellent
+STU313,Male,22,Patna,Bihar,75,5.0,9.12,49,41,856713,Yes,No,Excellent
+STU314,Female,24,Jaipur,Rajasthan,80,2.4,4.64,50,72,271832,No,Yes,Average
+STU315,Female,20,Kolkata,West Bengal,81,7.3,5.96,81,84,487724,No,No,Excellent
+STU316,Male,19,Kolkata,West Bengal,52,2.8,7.06,54,69,1283310,Yes,Yes,Excellent
+STU317,Male,25,Pune,Maharashtra,84,3.9,8.66,54,42,911820,No,No,Excellent
+STU318,Female,20,Mumbai,Maharashtra,55,3.8,9.2,42,99,1297935,Yes,Yes,Excellent
+STU319,Female,23,Jorhat,Assam,63,6.7,5.19,67,45,1013085,Yes,Yes,Excellent
+STU320,Female,19,Guwahati,Assam,55,3.7,6.69,60,70,1189865,No,Yes,Excellent
+STU321,Female,24,Bengaluru,Karnataka,59,2.0,7.73,88,47,321532,Yes,No,Excellent
+STU322,Male,24,Mumbai,Maharashtra,74,5.6,7.65,70,39,461129,No,No,Excellent
+STU323,Male,23,Patna,Bihar,75,7.2,6.32,55,41,1096604,No,No,Excellent
+STU324,Female,23,Mumbai,Maharashtra,69,3.0,7.2,84,47,578061,Yes,No,Excellent
+STU325,Female,18,Mumbai,Maharashtra,96,3.9,8.05,52,91,543318,No,No,Excellent
+STU326,Male,21,Lucknow,Uttar Pradesh,100,2.1,6.21,72,86,384478,Yes,Yes,Excellent
+STU327,Female,19,Patna,Bihar,65,1.2,4.78,63,60,674572,No,No,Average
+STU328,Male,22,Patna,Bihar,65,3.6,7.77,51,95,1330777,No,No,Excellent
+STU329,Female,24,Guwahati,Assam,68,1.2,4.77,94,62,564206,Yes,Yes,Average
+STU330,Male,21,Lucknow,Uttar Pradesh,51,7.1,9.82,83,36,1094253,Yes,Yes,Excellent
+STU331,Female,22,Mumbai,Maharashtra,88,6.6,6.18,85,70,988787,No,No,Excellent
+STU332,Female,22,Delhi,Delhi,79,3.1,7.36,79,85,1325758,Yes,Yes,Excellent
+STU333,Male,20,Mumbai,Maharashtra,93,1.8,4.85,57,76,680669,No,No,Excellent
+STU334,Male,25,Lucknow,Uttar Pradesh,98,2.7,4.81,94,86,1485232,No,Yes,Excellent
+STU335,Male,25,Mumbai,Maharashtra,66,7.3,6.73,87,39,1322689,Yes,No,Excellent
+STU336,Male,22,Pune,Maharashtra,82,3.1,5.43,82,58,716109,Yes,No,Excellent
+STU337,Female,21,Lucknow,Uttar Pradesh,98,7.4,9.71,97,77,1472448,Yes,Yes,Excellent
+STU338,Male,19,Mumbai,Maharashtra,76,6.5,6.32,56,72,1072576,Yes,No,Excellent
+STU339,Male,21,Kolkata,West Bengal,62,4.5,9.27,64,73,966348,Yes,Yes,Excellent
+STU340,Female,23,Pune,Maharashtra,76,7.9,9.41,69,53,763504,Yes,Yes,Excellent
+STU341,Male,20,Jorhat,Assam,70,5.4,4.53,57,61,453591,Yes,No,Excellent
+STU342,Female,18,Jaipur,Rajasthan,77,5.4,6.72,70,84,109791,Yes,Yes,Excellent
+STU343,Female,22,Pune,Maharashtra,98,6.8,5.55,83,35,1414257,Yes,Yes,Excellent
+STU344,Female,23,Jorhat,Assam,56,3.7,7.74,50,43,195878,No,No,Excellent
+STU345,Female,18,Bengaluru,Karnataka,93,8.0,6.39,97,97,853403,Yes,Yes,Excellent
+STU346,Female,18,Delhi,Delhi,64,6.1,5.22,86,37,1336675,Yes,Yes,Excellent
+STU347,Male,19,Bengaluru,Karnataka,90,2.8,7.44,43,41,1488251,Yes,Yes,Excellent
+STU348,Female,19,Bengaluru,Karnataka,78,3.7,7.51,70,54,530954,Yes,No,Excellent
+STU349,Male,19,Lucknow,Uttar Pradesh,67,5.4,8.35,66,48,1172871,Yes,No,Excellent
+STU350,Male,18,Kolkata,West Bengal,62,5.3,8.78,93,60,850616,No,No,Excellent
+STU351,Male,19,Lucknow,Uttar Pradesh,81,7.4,8.29,70,77,591793,Yes,Yes,Excellent
+STU352,Male,25,Jaipur,Rajasthan,92,4.5,9.72,89,100,257387,Yes,No,Excellent
+STU353,Female,19,Mumbai,Maharashtra,66,4.2,5.05,51,40,709363,No,No,Average
+STU354,Female,19,Guwahati,Assam,98,7.2,4.55,48,56,789251,No,No,Excellent
+STU355,Male,19,Pune,Maharashtra,71,2.3,6.7,69,69,908904,No,No,Excellent
+STU356,Female,20,Jorhat,Assam,94,6.1,9.9,94,55,317502,No,No,Excellent
+STU357,Female,25,Jaipur,Rajasthan,74,6.5,7.86,95,51,1113091,No,Yes,Excellent
+STU358,Male,25,Patna,Bihar,54,2.8,6.23,85,63,809467,Yes,No,Excellent
+STU359,Female,20,Pune,Maharashtra,92,5.7,6.62,93,41,124421,Yes,No,Excellent
+STU360,Female,21,Guwahati,Assam,98,4.4,5.82,57,41,1163107,Yes,No,Excellent
+STU361,Female,18,Guwahati,Assam,79,4.1,7.65,45,98,1037569,No,Yes,Excellent
+STU362,Female,23,Guwahati,Assam,75,3.9,7.56,40,46,1367106,No,Yes,Excellent
+STU363,Male,19,Pune,Maharashtra,53,6.7,9.14,61,95,1478179,No,No,Excellent
+STU364,Male,20,Delhi,Delhi,50,3.4,9.06,91,72,1248590,No,Yes,Excellent
+STU365,Male,24,Kolkata,West Bengal,58,6.8,8.58,66,48,633283,Yes,Yes,Excellent
+STU366,Female,25,Delhi,Delhi,79,6.8,5.55,61,48,969207,Yes,Yes,Excellent
+STU367,Male,20,Jaipur,Rajasthan,82,1.9,7.24,73,41,1260199,No,No,Excellent
+STU368,Male,22,Jorhat,Assam,56,3.7,7.8,96,76,1157195,No,No,Excellent
+STU369,Male,21,Bengaluru,Karnataka,71,7.8,6.99,48,52,965589,No,No,Excellent
+STU370,Male,23,Delhi,Delhi,89,6.0,8.28,98,51,1463329,Yes,No,Excellent
+STU371,Male,19,Lucknow,Uttar Pradesh,80,5.1,9.68,85,88,1219675,No,No,Excellent
+STU372,Male,18,Patna,Bihar,74,2.0,8.19,52,69,437505,No,No,Excellent
+STU373,Male,22,Mumbai,Maharashtra,63,6.3,4.68,92,92,314916,Yes,No,Excellent
+STU374,Female,21,Patna,Bihar,74,3.7,9.76,83,75,1257889,Yes,Yes,Excellent
+STU375,Female,25,Jaipur,Rajasthan,99,7.0,6.94,54,82,1333933,Yes,Yes,Excellent
+STU376,Female,22,Jorhat,Assam,93,1.5,9.79,87,100,350303,No,Yes,Excellent
+STU377,Male,20,Lucknow,Uttar Pradesh,66,1.9,7.71,56,35,793240,No,Yes,Average
+STU378,Female,21,Pune,Maharashtra,88,1.4,9.63,79,73,1128759,No,Yes,Excellent
+STU379,Male,23,Jorhat,Assam,83,1.5,7.28,66,86,292823,No,Yes,Excellent
+STU380,Female,25,Pune,Maharashtra,73,3.1,9.73,79,95,1277204,Yes,Yes,Excellent
+STU381,Female,22,Delhi,Delhi,91,5.3,7.92,42,76,899796,Yes,No,Excellent
+STU382,Female,21,Patna,Bihar,83,6.8,6.56,91,100,1034400,No,Yes,Excellent
+STU383,Male,24,Pune,Maharashtra,82,1.6,5.03,89,35,1414773,Yes,Yes,Average
+STU384,Male,25,Guwahati,Assam,63,4.8,8.37,87,90,1455937,Yes,Yes,Excellent
+STU385,Female,24,Pune,Maharashtra,52,1.6,4.8,90,67,1270387,Yes,Yes,Average
+STU386,Male,19,Bengaluru,Karnataka,78,5.4,6.88,41,84,348105,Yes,Yes,Excellent
+STU387,Female,18,Pune,Maharashtra,82,1.7,8.83,59,46,690384,No,No,Excellent
+STU388,Female,18,Kolkata,West Bengal,60,4.7,5.25,65,72,1429690,Yes,No,Excellent
+STU389,Male,23,Lucknow,Uttar Pradesh,85,2.0,4.73,76,85,1226489,Yes,No,Excellent
+STU390,Male,19,Delhi,Delhi,76,7.3,9.18,49,55,485860,Yes,No,Excellent
+STU391,Male,22,Jorhat,Assam,92,6.6,9.19,94,94,1451980,Yes,No,Excellent
+STU392,Female,19,Guwahati,Assam,62,6.1,7.18,61,80,368886,Yes,Yes,Excellent
+STU393,Female,24,Delhi,Delhi,70,4.4,6.31,82,74,1325093,Yes,No,Excellent
+STU394,Female,25,Jorhat,Assam,50,3.2,8.82,85,90,680239,No,Yes,Excellent
+STU395,Male,21,Kolkata,West Bengal,78,3.5,6.18,75,48,468616,Yes,No,Excellent
+STU396,Male,18,Mumbai,Maharashtra,96,7.2,4.92,44,37,1163630,Yes,No,Excellent
+STU397,Female,20,Lucknow,Uttar Pradesh,66,4.8,9.99,70,54,867177,No,Yes,Excellent
+STU398,Male,25,Kolkata,West Bengal,82,4.6,6.68,72,36,1489737,Yes,Yes,Excellent
+STU399,Male,25,Jorhat,Assam,61,5.0,7.61,95,53,1113980,No,Yes,Excellent
+STU400,Female,25,Delhi,Delhi,54,2.9,5.79,82,61,1186084,No,No,Excellent
+STU401,Female,23,Patna,Bihar,52,7.9,6.28,85,70,652213,Yes,No,Excellent
+STU402,Female,25,Jaipur,Rajasthan,91,7.3,4.93,56,83,567453,No,No,Excellent
+STU403,Male,20,Kolkata,West Bengal,88,1.0,9.35,68,56,582325,Yes,No,Excellent
+STU404,Female,25,Jorhat,Assam,60,3.5,8.45,47,64,969507,No,Yes,Excellent
+STU405,Male,20,Kolkata,West Bengal,63,5.1,8.06,66,37,611013,Yes,Yes,Excellent
+STU406,Female,19,Lucknow,Uttar Pradesh,52,7.2,5.31,50,68,477566,No,Yes,Excellent
+STU407,Male,22,Delhi,Delhi,78,5.2,7.09,70,56,560039,No,Yes,Excellent
+STU408,Male,19,Jorhat,Assam,96,5.8,9.57,78,43,581954,No,No,Excellent
+STU409,Female,18,Patna,Bihar,62,4.7,9.5,83,88,413652,Yes,Yes,Excellent
+STU410,Female,23,Lucknow,Uttar Pradesh,82,6.3,5.01,82,51,1365578,Yes,No,Excellent
+STU411,Female,20,Patna,Bihar,94,4.7,5.76,91,96,899510,No,Yes,Excellent
+STU412,Male,18,Mumbai,Maharashtra,80,6.4,9.51,45,71,1354709,No,No,Excellent
+STU413,Male,20,Patna,Bihar,86,4.7,7.36,64,61,762493,No,No,Excellent
+STU414,Female,21,Bengaluru,Karnataka,91,5.1,5.94,74,89,1284199,No,No,Excellent
+STU415,Female,20,Bengaluru,Karnataka,85,6.5,7.15,63,96,632210,No,No,Excellent
+STU416,Female,18,Guwahati,Assam,97,2.6,8.81,100,55,310299,Yes,No,Excellent
+STU417,Male,22,Jorhat,Assam,74,7.8,4.53,45,53,1089160,No,Yes,Excellent
+STU418,Male,25,Delhi,Delhi,73,1.6,4.71,64,86,1387579,No,Yes,Average
+STU419,Male,18,Kolkata,West Bengal,50,2.4,8.11,91,71,508413,Yes,Yes,Excellent
+STU420,Female,21,Pune,Maharashtra,65,5.6,9.87,45,70,937673,No,No,Excellent
+STU421,Female,21,Lucknow,Uttar Pradesh,50,6.2,4.88,45,71,1272546,No,No,Excellent
+STU422,Male,22,Jaipur,Rajasthan,62,4.2,6.72,40,68,467074,No,Yes,Excellent
+STU423,Male,23,Pune,Maharashtra,57,6.6,9.76,96,67,1028553,No,No,Excellent
+STU424,Female,21,Kolkata,West Bengal,93,4.2,7.73,41,96,343832,No,Yes,Excellent
+STU425,Male,24,Delhi,Delhi,70,3.9,6.44,74,36,652284,Yes,No,Excellent
+STU426,Male,25,Pune,Maharashtra,54,4.9,5.48,60,80,558366,No,Yes,Excellent
+STU427,Male,19,Delhi,Delhi,65,6.1,9.3,53,64,525232,Yes,No,Excellent
+STU428,Female,23,Guwahati,Assam,55,5.7,8.15,79,35,1235553,Yes,No,Excellent
+STU429,Male,18,Kolkata,West Bengal,86,7.1,7.2,88,100,687761,No,Yes,Excellent
+STU430,Male,25,Lucknow,Uttar Pradesh,77,4.3,7.47,72,79,925684,Yes,No,Excellent
+STU431,Male,22,Pune,Maharashtra,94,1.1,8.21,64,47,782489,No,No,Excellent
+STU432,Female,23,Delhi,Delhi,67,4.3,7.87,63,58,1145996,No,Yes,Excellent
+STU433,Female,24,Pune,Maharashtra,75,3.0,5.49,48,64,309442,No,Yes,Excellent
+STU434,Male,23,Delhi,Delhi,59,6.6,8.56,70,36,470372,No,No,Excellent
+STU435,Male,22,Kolkata,West Bengal,69,2.8,9.22,43,85,307565,Yes,Yes,Excellent
+STU436,Male,24,Kolkata,West Bengal,90,1.7,8.6,56,81,855617,No,No,Excellent
+STU437,Female,25,Guwahati,Assam,72,7.1,9.8,52,57,696867,No,No,Excellent
+STU438,Female,19,Guwahati,Assam,74,5.3,7.05,49,56,1443394,No,No,Excellent
+STU439,Female,23,Guwahati,Assam,60,3.4,6.22,81,72,660930,No,No,Excellent
+STU440,Male,21,Jaipur,Rajasthan,83,7.8,6.78,51,37,362227,Yes,No,Excellent
+STU441,Female,19,Jorhat,Assam,75,1.7,4.85,96,95,1250148,Yes,Yes,Excellent
+STU442,Female,25,Guwahati,Assam,66,5.3,4.96,99,84,748797,Yes,Yes,Excellent
+STU443,Female,25,Jorhat,Assam,58,4.7,5.44,42,80,781996,No,No,Excellent
+STU444,Female,21,Jorhat,Assam,94,4.8,7.75,69,90,1197774,No,No,Excellent
+STU445,Female,22,Guwahati,Assam,78,3.2,6.77,49,73,122137,Yes,Yes,Excellent
+STU446,Female,21,Kolkata,West Bengal,84,1.1,9.57,100,96,728328,Yes,No,Excellent
+STU447,Female,24,Patna,Bihar,85,3.6,6.76,75,90,927855,Yes,Yes,Excellent
+STU448,Male,19,Delhi,Delhi,66,1.6,7.94,73,69,697010,No,No,Excellent
+STU449,Female,18,Jorhat,Assam,58,3.0,8.0,79,92,670706,No,Yes,Excellent
+STU450,Male,21,Jorhat,Assam,53,7.8,4.62,46,71,664543,Yes,No,Excellent
+STU451,Male,23,Guwahati,Assam,59,1.1,5.69,66,74,1145211,No,No,Average
+STU452,Male,22,Guwahati,Assam,98,7.7,4.81,89,85,249704,No,Yes,Excellent
+STU453,Male,25,Bengaluru,Karnataka,50,1.9,8.72,55,84,1028956,Yes,Yes,Excellent
+STU454,Male,22,Guwahati,Assam,83,5.7,5.65,64,74,777512,Yes,Yes,Excellent
+STU455,Female,18,Kolkata,West Bengal,90,3.1,6.48,43,62,336828,Yes,No,Excellent
+STU456,Male,23,Jorhat,Assam,100,2.9,5.16,90,66,118727,Yes,No,Excellent
+STU457,Female,20,Guwahati,Assam,65,2.1,5.0,79,78,1410997,Yes,Yes,Excellent
+STU458,Female,23,Lucknow,Uttar Pradesh,100,1.8,7.18,60,79,1020060,Yes,Yes,Excellent
+STU459,Male,23,Jorhat,Assam,66,7.3,7.17,68,72,1238195,No,Yes,Excellent
+STU460,Female,22,Pune,Maharashtra,96,4.3,9.27,78,55,244444,Yes,No,Excellent
+STU461,Male,23,Lucknow,Uttar Pradesh,73,4.2,8.77,72,83,489093,Yes,No,Excellent
+STU462,Female,24,Guwahati,Assam,92,7.8,9.0,52,98,1256511,Yes,No,Excellent
+STU463,Male,25,Pune,Maharashtra,57,1.7,8.12,42,51,474632,Yes,Yes,Average
+STU464,Female,21,Delhi,Delhi,56,1.2,8.03,64,97,1202727,No,Yes,Excellent
+STU465,Female,24,Jaipur,Rajasthan,95,1.5,9.62,53,97,267681,No,Yes,Excellent
+STU466,Male,19,Pune,Maharashtra,100,6.0,9.03,57,40,247614,No,Yes,Excellent
+STU467,Male,23,Guwahati,Assam,96,2.6,6.62,52,66,1295434,Yes,No,Excellent
+STU468,Male,25,Kolkata,West Bengal,94,5.7,9.36,50,58,1253361,No,No,Excellent
+STU469,Male,21,Pune,Maharashtra,70,4.9,9.98,94,82,964746,No,No,Excellent
+STU470,Male,22,Bengaluru,Karnataka,99,4.9,8.6,63,92,1038475,No,Yes,Excellent
+STU471,Female,18,Jaipur,Rajasthan,51,4.6,9.96,59,35,729845,Yes,Yes,Excellent
+STU472,Female,20,Mumbai,Maharashtra,85,4.6,7.64,76,54,297734,Yes,No,Excellent
+STU473,Male,19,Jorhat,Assam,66,3.6,7.7,54,67,729779,Yes,No,Excellent
+STU474,Female,19,Pune,Maharashtra,100,4.4,7.19,97,47,1348290,No,Yes,Excellent
+STU475,Female,18,Patna,Bihar,99,3.3,9.34,67,88,352791,Yes,Yes,Excellent
+STU476,Male,24,Mumbai,Maharashtra,83,1.3,7.47,49,76,1153612,Yes,Yes,Excellent
+STU477,Male,23,Kolkata,West Bengal,98,5.2,7.28,54,90,707719,No,Yes,Excellent
+STU478,Male,20,Guwahati,Assam,80,5.0,4.77,65,68,278423,No,No,Excellent
+STU479,Male,22,Kolkata,West Bengal,85,2.4,6.67,76,60,1276853,Yes,Yes,Excellent
+STU480,Male,23,Bengaluru,Karnataka,70,5.8,7.67,47,87,988229,No,No,Excellent
+STU481,Female,18,Pune,Maharashtra,88,5.6,8.73,50,79,1392309,No,Yes,Excellent
+STU482,Male,22,Delhi,Delhi,62,5.8,5.36,86,45,335660,Yes,Yes,Excellent
+STU483,Male,21,Patna,Bihar,71,5.9,5.11,68,95,147706,No,Yes,Excellent
+STU484,Female,20,Lucknow,Uttar Pradesh,83,6.3,7.52,79,53,138563,No,Yes,Excellent
+STU485,Female,22,Patna,Bihar,68,2.4,8.33,57,41,1075093,Yes,Yes,Excellent
+STU486,Female,25,Pune,Maharashtra,56,1.1,9.27,81,84,584795,No,Yes,Excellent
+STU487,Female,25,Jaipur,Rajasthan,84,1.6,5.59,69,37,183366,Yes,No,Average
+STU488,Female,18,Bengaluru,Karnataka,97,2.1,6.41,62,80,1411204,No,Yes,Excellent
+STU489,Female,20,Mumbai,Maharashtra,74,7.2,8.98,41,70,573081,Yes,No,Excellent
+STU490,Female,22,Guwahati,Assam,96,3.7,9.78,79,64,975211,Yes,Yes,Excellent
+STU491,Female,20,Jaipur,Rajasthan,71,4.1,5.22,81,52,1318509,Yes,Yes,Excellent
+STU492,Male,23,Bengaluru,Karnataka,99,2.0,9.63,98,55,765837,Yes,Yes,Excellent
+STU493,Male,21,Jorhat,Assam,96,1.2,6.25,66,87,736167,No,No,Excellent
+STU494,Male,18,Guwahati,Assam,58,2.3,8.69,79,69,1370044,Yes,Yes,Excellent
+STU495,Female,25,Pune,Maharashtra,55,5.8,7.12,72,95,1462243,No,Yes,Excellent
+STU496,Male,21,Kolkata,West Bengal,58,2.1,5.74,66,36,665934,No,Yes,Average
+STU497,Female,24,Guwahati,Assam,61,7.5,9.92,95,97,781355,No,Yes,Excellent
+STU498,Female,25,Patna,Bihar,88,6.1,6.59,60,85,1382418,Yes,Yes,Excellent
+STU499,Male,22,Patna,Bihar,65,4.6,6.68,87,40,1269583,No,Yes,Excellent
+STU500,Male,20,Kolkata,West Bengal,75,7.2,8.76,58,94,449147,No,No,Excellent
